@@ -1,0 +1,9 @@
+streamlit>=1.40
+numpy
+pandas
+pillow
+joblib
+scikit-learn      # MUST match the version used in Colab (the notebook prints it)
+scikit-image
+opencv-python-headless
+tensorflow-cpu    # MUST match the version used in Colab (the notebook prints it)
